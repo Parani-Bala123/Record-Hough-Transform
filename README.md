@@ -62,10 +62,11 @@ plt.title("Result of Hough Transform")
 plt.axis('off')
 ```
 ## Output:
-<img width="1372" height="516" alt="image" src="https://github.com/user-attachments/assets/8973ffc7-cd2e-4aac-920e-42fc83396e02" />
-<img width="1370" height="523" alt="image" src="https://github.com/user-attachments/assets/41de0728-d4ce-4562-9f1a-cf51e9ed83e5" />
-<img width="1367" height="532" alt="image" src="https://github.com/user-attachments/assets/1010ff19-c540-4c50-8f0a-6eb8a7389d11" />
-<img width="1372" height="522" alt="image" src="https://github.com/user-attachments/assets/068fd3e5-48bb-4ec8-a888-06ddff99ecf8" />
+<img width="1225" height="487" alt="image" src="https://github.com/user-attachments/assets/9396384f-2712-40ca-a709-e7e0064702c9" />
+<img width="1231" height="491" alt="image" src="https://github.com/user-attachments/assets/5f96051a-b7a2-4ea8-b324-b334f69aa6cb" />
+<img width="1232" height="495" alt="image" src="https://github.com/user-attachments/assets/876bc357-bd33-4be3-a3a5-e5f8d189946b" />
+<img width="1227" height="482" alt="image" src="https://github.com/user-attachments/assets/9dda4598-cde7-4498-8831-7e5aa0d94331" />
+
 
 ## Result
 The Hough Transform technique was implemented using OpenCV. The input image was converted into grayscale, and edges were detected using the Canny Edge Detector. The Probabilistic Hough Line Transform was applied, and the detected line coordinates were stored in the `lines` variable.
