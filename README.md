@@ -69,5 +69,5 @@ plt.axis('off')
 
 
 ## Result
-The Hough Transform technique was implemented using OpenCV. The input image was converted into grayscale, and edges were detected using the Canny Edge Detector. The Probabilistic Hough Line Transform was applied, and the detected line coordinates were stored in the `lines` variable.
+The Hough Transform technique was implemented using OpenCV. The input image was converted into grayscale, and edges were detected using the Canny Edge Detector. The Probabilistic Hough Line Transform was applied, and the detected line coordinates were stored in the lines variable.
 
